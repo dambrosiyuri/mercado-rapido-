@@ -1,0 +1,9 @@
+# Node
+node_modules/
+.env
+dist/
+
+# Expo
+.expo/
+.vscode/
+.idea/
